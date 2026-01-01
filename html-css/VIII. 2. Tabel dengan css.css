@@ -1,0 +1,17 @@
+/*VIII. 2. Tabel dengan css.css*/
+TH {
+	color: #E6E6FA;
+	background-color: #336699;
+	border-width: 2px;
+	border-style: groove;
+	border-color: cyan;
+	font-size: 12pt;
+}
+TD {
+	color: lime;
+	background-color: #008080;
+	border-width: 5px;
+	border-style: inset;
+	border-color: #000080;
+	font-size: 20pt;
+}

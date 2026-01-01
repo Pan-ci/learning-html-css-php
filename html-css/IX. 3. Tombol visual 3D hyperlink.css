@@ -1,0 +1,41 @@
+/*IX. 3. Tombol visual 3D hyperlink*/
+.linkTinggal {
+	border: 1px dashed #FFD700
+	padding: 7px;
+	margin: 10px;
+	text-align: center;
+	background-color: #708090;
+	width: 120px;
+}
+.linkTinggal a {
+	display: flex;
+	margin: 10px;
+	border-top: 3px outset #C0C0C0;
+	border-left: 6px double #FF7F50;
+	border-right: 9px ridge #ADD8E6;
+	border-bottom: 12px dotted #F0E68C;
+	padding: 6px, 11px;
+	text-align: right;
+	background-color: #DDA0DD;
+	color: #7FFF00;
+	text-decoration: overline; 
+}
+.linkTinggal a:link {
+	color: #FA8072;
+}
+.linkTinggal a:visited {
+	color: #E6E6FA;
+}
+.linkTinggal a:hover {
+	display: grid;
+	margin: 10px 0px;
+	border-top: 3px outset #D2691E;
+	border-left: 6px double #4B0082;
+	border-right: 9px ridge #FF8C00;
+	border-bottom: 12px dotted #BC8F8F;
+	padding: 6px, 11px, 2px, 5px;
+	text-align: left;
+	background-color: #DDA0DD;
+	color: #7FFF00;
+	text-decoration: none; 
+}

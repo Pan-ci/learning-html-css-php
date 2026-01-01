@@ -1,0 +1,14 @@
+/*II. Aturan Penulisan pada CSS*/
+body {
+	color: purple;
+	font-size: small;
+}
+h1, h2 {
+	font-size: 1.2em;
+}
+p {
+font-size: 16px;
+}
+h1 {
+	line-height: 1.5ex; /*menggunakan ex untuk tinggi garis*/
+}

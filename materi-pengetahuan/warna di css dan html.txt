@@ -1,0 +1,60 @@
+Dalam CSS dan HTML, ada berbagai cara untuk mendefinisikan warna. Berikut adalah beberapa metode yang umum digunakan:
+
+### 1. **Nama Warna**
+CSS mendukung sejumlah nama warna standar. Contohnya:
+- Red
+- Green
+- Blue
+- Yellow
+- Cyan
+- Magenta
+- Orange
+- Purple
+- Black
+- White
+
+### 2. **Hexadecimal**
+Warna dapat ditentukan menggunakan kode hex. Formatnya adalah `#RRGGBB`, di mana `RR`, `GG`, dan `BB` adalah dua digit hexadecimal untuk merah, hijau, dan biru. Contoh:
+- `#FF0000` (Merah)
+- `#00FF00` (Hijau)
+- `#0000FF` (Biru)
+- `#FFFFFF` (Putih)
+- `#000000` (Hitam)
+
+### 3. **RGB (Red, Green, Blue)**
+Warna juga dapat ditentukan dengan fungsi `rgb()`, yang menggunakan nilai antara 0 hingga 255 untuk masing-masing komponen. Contoh:
+- `rgb(255, 0, 0)` (Merah)
+- `rgb(0, 255, 0)` (Hijau)
+- `rgb(0, 0, 255)` (Biru)
+
+### 4. **RGBA**
+Mirip dengan RGB, tetapi dengan tambahan komponen alpha untuk transparansi. Contoh:
+- `rgba(255, 0, 0, 0.5)` (Merah setengah transparan)
+
+### 5. **HSL (Hue, Saturation, Lightness)**
+Warna dapat ditentukan menggunakan fungsi `hsl()`. Formatnya adalah `hsl(hue, saturation, lightness)`. Contoh:
+- `hsl(0, 100%, 50%)` (Merah)
+- `hsl(120, 100%, 50%)` (Hijau)
+- `hsl(240, 100%, 50%)` (Biru)
+
+### 6. **HSLA**
+Seperti HSL, tetapi juga dengan komponen alpha. Contoh:
+- `hsla(0, 100%, 50%, 0.5)` (Merah setengah transparan)
+
+### Contoh Penggunaan dalam CSS
+```css
+body {
+    background-color: #f0f0f0; /* Menggunakan hex */
+    color: rgb(255, 0, 0); /* Menggunakan RGB */
+}
+
+h1 {
+    color: hsl(240, 100%, 50%); /* Menggunakan HSL */
+}
+
+.button {
+    background-color: rgba(0, 128, 0, 0.7); /* Menggunakan RGBA */
+}
+```
+
+Dengan menggunakan berbagai format warna ini, Anda bisa menyesuaikan desain sesuai kebutuhan!

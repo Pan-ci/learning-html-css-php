@@ -1,0 +1,11 @@
+HTML dan CSS memiliki banyak warna yang dapat digunakan. Berikut adalah beberapa cara untuk mengklasifikasikannya:
+
+1. **Warna Nama (Named Colors)**: CSS mendukung 140 nama warna yang telah ditentukan, seperti `red`, `blue`, `green`, `cyan`, `magenta`, dan banyak lagi.
+
+2. **Kode Hex**: Kamu bisa menggunakan kode hex untuk mewakili warna. Ada jutaan kombinasi warna yang bisa dibuat dengan format `#RRGGBB`, di mana `RR`, `GG`, dan `BB` adalah nilai hexadecimal untuk merah, hijau, dan biru.
+
+3. **RGB dan RGBA**: Dengan menggunakan format `rgb(r, g, b)`, kamu bisa menentukan warna dengan nilai antara 0 dan 255 untuk masing-masing komponen warna. Format `rgba(r, g, b, a)` juga memungkinkan penambahan transparansi (alpha) dengan nilai antara 0 (transparan) dan 1 (opak).
+
+4. **HSL dan HSLA**: Format `hsl(h, s%, l%)` dan `hsla(h, s%, l%, a)` memungkinkan pengaturan warna berdasarkan hue, saturation, dan lightness, dengan penambahan transparansi untuk HSLA.
+
+Secara keseluruhan, jumlah warna yang bisa digunakan sangat besar—mencakup jutaan warna ketika mempertimbangkan variasi dalam kode hex, RGB, dan HSL. Namun, untuk keperluan desain web, umumnya 140 nama warna dan variasi RGB/RGBA serta HSL/HSLA yang lebih umum digunakan.

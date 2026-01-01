@@ -1,0 +1,16 @@
+<?php
+session_start();
+session_destroy(); // Hapus sesi
+header("Location: login.html"); // Arahkan kembali ke halaman login
+exit();
+
+/* Langkah 6: Menambahkan Pengamanan Password
+Pada saat menambah data pengguna baru, pastikan untuk menyimpan password dengan aman menggunakan password_hash. Misalnya, untuk menambah user baru:
+
+php
+Copy code
+$password = 'admin123';
+$hashed_password = password_hash($password, PASSWORD_DEFAULT);
+
+$sql = "INSERT INTO users (username, password) VALUES ('admin', '$hashed_password')";*/
+?>

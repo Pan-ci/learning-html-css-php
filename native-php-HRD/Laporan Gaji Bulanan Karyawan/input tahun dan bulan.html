@@ -1,0 +1,34 @@
+<form action="proses_laporan.php" method="post">
+    <!-- Hidden input untuk menyimpan id_lgb -->
+    <label for="id_lgb">ID LGB</label>
+    <input type="text" name="id_lgb">
+
+    <label for="bulan">Pilih Bulan:</label>
+    <select name="bulan" id="bulan">
+        <option value="1">Januari</option>
+        <option value="2">Februari</option>
+        <option value="3">Maret</option>
+        <option value="4">April</option>
+        <option value="5">Mei</option>
+        <option value="6">Juni</option>
+        <option value="7">Juli</option>
+        <option value="8">Agustus</option>
+        <option value="9">September</option>
+        <option value="10">Oktober</option>
+        <option value="11">November</option>
+        <option value="12">Desember</option>
+    </select>
+
+    <label for="tahun">Pilih Tahun:</label>
+    <select name="tahun" id="tahun">
+        <option value="2023">2023</option>
+        <option value="2024">2024</option>
+        <option value="2025">2025</option>
+        <!-- Add more years as needed -->
+    </select>
+
+    <label for="id_KRY">ID Karyawan:</label>
+    <input type="text" name="id_KRY" id="id_KRY" placeholder="Masukkan ID Karyawan" required>
+
+    <button type="submit">Buat Laporan Gaji</button>
+</form>

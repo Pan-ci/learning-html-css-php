@@ -1,0 +1,112 @@
+<html>
+<head>
+<title>Latihan6-2</title>
+</head>
+<body>
+
+<!--Latihan6-2-->
+<!--Link internal-->
+<a href="#bawah">ke bagian bawah</a>
+<a name="atas"></a>
+<p><pre>fun main() {
+    val maFon = FoldablePhone(false)
+    maFon.beingFolded()
+    maFon.switchOff()
+    maFon.switchOn()
+    maFon.beingUnfolded()
+    maFon.switchOff()
+    maFon.switchOn()
+    maFon.beingFolded()    
+}
+</pre></p>
+<p><pre>open class Phone(var isScreenLightOn: Boolean = false) {
+    open fun switchOn() {
+        isScreenLightOn = true
+    }
+    
+    open fun switchOff() {
+        isScreenLightOn = false
+    }
+    
+    //wkwkwk, malas override, ga pernah dipake pula ni metode
+    open fun checkPhoneScreenLight() {
+        val phoneScreenLight = if(isScreenLightOn) "on" 
+        else "off"
+        println("The phone screen's light is $phoneScreenLight.")
+    }
+}
+</pre></p>
+<p><pre>class FoldablePhone(
+    isScreenLightOn: Boolean
+):
+Phone(isScreenLightOn = isScreenLightOn) {
+    var isFolded: Boolean = true
+    override fun switchOn() {
+        val onButUnfolded = when{
+            !isFolded && !isScreenLightOn -> {
+                super.switchOn()
+                "Foldable Phone is unfolded and switched on."
+            }
+            !isFolded && isScreenLightOn -> "Foldable Phone is already switched on."
+            isFolded && !isScreenLightOn -> "Unfold the Foldable Phone to switch it on."
+            isFolded && isScreenLightOn -> {
+                super.switchOff()
+                """Invalid status, Foldable Phone can't switching on while unfolding,
+it is forced to switch off, please fold it before switching it on."""
+            }
+            else -> "Something wrong, I can feel it."
+        }
+        println(onButUnfolded)
+    }
+    override fun switchOff() {
+        val offFoldedOrUnfolded = when{
+            !isFolded && !isScreenLightOn -> "Foldable Phone is unfolded and already switched off."
+            !isFolded && isScreenLightOn -> {
+                super.switchOff()
+                "Foldable Phone is still unfolded, but switching off."
+            }
+            isFolded && !isScreenLightOn -> "Foldable Phone is folded and already switched off."
+            isFolded && isScreenLightOn -> {
+                super.switchOff()
+                "Foldable Phone is still folded, but forced to switch off."
+            }
+            else -> "Something wrong, I can feel it, but i know nothing."
+        }
+        println(offFoldedOrUnfolded)
+    }
+    fun beingFolded() {
+        when {
+            isFolded && !isScreenLightOn -> println("Foldable Phone is already folded")
+            !isFolded && isScreenLightOn -> {
+                isFolded = true
+                super.switchOff()
+                println("Foldable Phone is folding, it is forced to be switched off.")
+            }
+            isFolded && isScreenLightOn -> {
+                super.switchOff()
+                println("Foldable Phone is already folded, but it is forced to be switched off, "
+                       + "please unfold it before switching it on")
+            }
+            !isFolded && !isScreenLightOn -> {
+                isFolded = true
+                println("Foldable Phone is folding.")
+            }
+        }         
+    }
+    fun beingUnfolded() {
+        when{
+            !isFolded -> println("Foldable Phone is already unfolded.")
+            isFolded -> {
+                isFolded = false
+                println("Foldable Phone is now unfolded.")
+            }
+        }
+    }    
+}
+<a name="bawah"></a>
+<a href="#atas">ke bagian atas</a>
+</pre><p>
+
+</p>
+</body>
+</html>

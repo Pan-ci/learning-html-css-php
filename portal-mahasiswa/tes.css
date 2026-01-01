@@ -1,0 +1,46 @@
+.table {
+    display: flex; /* Menggunakan flexbox untuk membuat kolom */
+    width: 100%; /* Lebar penuh */
+}
+
+.row {
+    display: flex; /* Menggunakan flexbox untuk baris */
+    width: 100%;
+}
+
+.upperColumn {
+    padding-top: 10%;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.columnNo {
+    padding-top: 17px;
+    width: 10%;
+}
+.column {
+    padding-top: 5px;
+    padding-bottom: 20px; /* Padding untuk sel */
+    border: 1px solid #ccc; /* Garis batas untuk kolom */
+    box-sizing: border-box; /* Memastikan padding dan border dihitung dalam lebar total */
+}
+
+.column-10 {
+    padding-top: 8px;
+    width: 10%;
+}
+.nilaiAngka{
+    padding-top: 10%;
+}
+.column-30 {
+    width: 30%; /* Lebar 25% */
+}
+.inputSKS{
+    width: 100%;
+}
+.column-40 {
+    width: 40%; /* Lebar 25% */
+}
+
+.column-50 {
+    width: 50%; /* Lebar 50% */
+}
